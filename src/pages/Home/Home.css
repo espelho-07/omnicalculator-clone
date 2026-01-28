@@ -1,0 +1,254 @@
+/**
+ * =============================================================================
+ * HOME PAGE STYLES - OMNICALCULATOR EXACT MATCH
+ * =============================================================================
+ * 
+ * Layout: Text on left, search on right (Omni's exact hero layout)
+ */
+
+/* =============================================================================
+   HERO SECTION - OMNI EXACT LAYOUT
+   Two-column: headline left, search right
+   ============================================================================= */
+
+.hero {
+    background: linear-gradient(135deg, #EEF4FF 0%, #F7F9FF 50%, #FFFFFF 100%);
+    padding: 60px 0 80px;
+    min-height: 280px;
+}
+
+.hero__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+}
+
+/* Left side - headline */
+.hero__text {
+    flex-shrink: 0;
+}
+
+.hero__title {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    line-height: 1.15;
+}
+
+.hero__title-line {
+    display: block;
+}
+
+/* "Your life in" - 30px, weight 700, dark */
+.hero__title-line:first-child {
+    font-size: 30px;
+    font-weight: 700;
+    color: #0A0A0A;
+}
+
+/* "3787 free ✦" - 34px, weight 700, blue */
+.hero__title-number {
+    font-size: 34px;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.hero__title-icon {
+    color: #FF6B35;
+    margin-left: 8px;
+    font-size: 20px;
+    display: inline-block;
+    animation: sparkle 2s ease-in-out infinite;
+}
+
+@keyframes sparkle {
+
+    0%,
+    100% {
+        transform: rotate(0deg) scale(1);
+    }
+
+    50% {
+        transform: rotate(15deg) scale(1.1);
+    }
+}
+
+/* "calculators" - 34px, weight 700, dark */
+.hero__title-line:last-child {
+    font-size: 34px;
+    font-weight: 700;
+    color: #212427;
+}
+
+/* Right side - search */
+.hero__search {
+    flex: 1;
+    max-width: 520px;
+}
+
+/* =============================================================================
+   CATEGORY GRID - OMNI EXACT
+   6 columns on desktop
+   ============================================================================= */
+
+.categories-section {
+    background-color: var(--color-bg-primary);
+    padding: 48px 0;
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 16px;
+}
+
+/* =============================================================================
+   FEATURED SECTION
+   ============================================================================= */
+
+.featured-section {
+    background-color: var(--color-bg-primary);
+}
+
+.featured-section__title {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.featured-section__subtitle {
+    font-size: 16px;
+    color: var(--color-text-muted);
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* =============================================================================
+   STATS SECTION
+   ============================================================================= */
+
+.stats-section {
+    background-color: var(--color-bg-secondary);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+    text-align: center;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.stat__number {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.stat__label {
+    font-size: 14px;
+    color: var(--color-text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* =============================================================================
+   RESPONSIVE
+   ============================================================================= */
+
+@media (max-width: 1200px) {
+    .categories-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (max-width: 1024px) {
+    .hero__container {
+        flex-direction: column;
+        text-align: center;
+        gap: 32px;
+    }
+
+    .hero__title {
+        align-items: center;
+    }
+
+    .hero__search {
+        max-width: 480px;
+        width: 100%;
+    }
+
+    .hero__title-line:first-child {
+        font-size: 26px;
+    }
+
+    .hero__title-number,
+    .hero__title-line:last-child {
+        font-size: 30px;
+    }
+
+    .categories-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .featured-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 40px 0 60px;
+    }
+
+    .hero__title-line:first-child {
+        font-size: 22px;
+    }
+
+    .hero__title-number,
+    .hero__title-line:last-child {
+        font-size: 26px;
+    }
+
+    .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .featured-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stat__number {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero__title-line:first-child {
+        font-size: 20px;
+    }
+
+    .hero__title-number,
+    .hero__title-line:last-child {
+        font-size: 24px;
+    }
+}

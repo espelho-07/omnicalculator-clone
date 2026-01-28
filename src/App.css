@@ -1,0 +1,49 @@
+/**
+ * =============================================================================
+ * APP-LEVEL STYLES
+ * =============================================================================
+ * 
+ * Global layout styles for the app wrapper.
+ * Uses flexbox to push footer to bottom.
+ */
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/**
+ * Main content wrapper
+ * WHY FLEX-GROW:
+ * - Pushes footer to bottom of viewport
+ * - Works with any content height
+ */
+.app__content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/**
+ * 404 page styling
+ */
+.not-found {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: var(--space-16);
+}
+
+.not-found h1 {
+  font-size: var(--font-size-3xl);
+  margin-bottom: var(--space-4);
+}
+
+.not-found p {
+  font-size: var(--font-size-lg);
+  color: var(--color-text-tertiary);
+  margin-bottom: var(--space-8);
+}

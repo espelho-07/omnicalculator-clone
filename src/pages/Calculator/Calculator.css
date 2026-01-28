@@ -1,0 +1,191 @@
+/**
+ * =============================================================================
+ * CALCULATOR PAGE STYLES - OMNICALCULATOR MATCH
+ * =============================================================================
+ */
+
+.calculator-page {
+    min-height: calc(100vh - var(--header-height-with-nav));
+    padding-bottom: 64px;
+}
+
+/* =============================================================================
+   TWO-COLUMN LAYOUT
+   ============================================================================= */
+
+.calculator-page__layout {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 48px;
+    align-items: start;
+    padding-top: 24px;
+}
+
+/* =============================================================================
+   CONTENT COLUMN (Left)
+   ============================================================================= */
+
+.calculator-page__content {
+    min-width: 0;
+}
+
+.calculator-page__header {
+    margin-bottom: 24px;
+}
+
+.calculator-page__title {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin-bottom: 16px;
+}
+
+.calculator-page__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.calculator-page__creators {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.calculator-page__creators-label {
+    font-size: 11px;
+    color: var(--color-text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.calculator-page__creators-names {
+    font-size: 14px;
+    color: var(--color-primary);
+    font-weight: 500;
+}
+
+.calculator-page__review-count {
+    font-size: 14px;
+    color: var(--color-text-muted);
+}
+
+.calculator-page__description {
+    font-size: 16px;
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+    margin-bottom: 32px;
+}
+
+/* =============================================================================
+   EXPLANATION SECTION
+   ============================================================================= */
+
+.calculator-page__explanation {
+    margin-top: 32px;
+    padding-top: 32px;
+    border-top: 1px solid var(--color-border-light);
+}
+
+.calculator-page__explanation h2 {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--color-text-primary);
+    margin-bottom: 16px;
+}
+
+.calculator-page__explanation h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    margin-top: 32px;
+    margin-bottom: 12px;
+}
+
+.calculator-page__explanation p {
+    font-size: 15px;
+    color: var(--color-text-secondary);
+    line-height: 1.7;
+    margin-bottom: 16px;
+}
+
+.calculator-page__explanation ul {
+    margin-bottom: 24px;
+    padding-left: 0;
+}
+
+.calculator-page__explanation li {
+    font-size: 15px;
+    color: var(--color-text-secondary);
+    line-height: 1.7;
+    margin-bottom: 8px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.calculator-page__explanation li::before {
+    content: '•';
+    color: var(--color-primary);
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* =============================================================================
+   SIDEBAR COLUMN (Right) - Calculator Tool
+   ============================================================================= */
+
+.calculator-page__sidebar {
+    position: sticky;
+    top: calc(var(--header-height-with-nav) + 24px);
+}
+
+.calculator-page__tool-wrapper {
+    margin-bottom: 24px;
+}
+
+/* =============================================================================
+   RESPONSIVE
+   ============================================================================= */
+
+@media (max-width: 1024px) {
+    .calculator-page__layout {
+        grid-template-columns: 1fr 340px;
+        gap: 32px;
+    }
+}
+
+@media (max-width: 900px) {
+    .calculator-page__layout {
+        grid-template-columns: 1fr;
+    }
+
+    .calculator-page__sidebar {
+        order: -1;
+        position: static;
+    }
+
+    .calculator-page__tool-wrapper {
+        margin-bottom: 32px;
+    }
+
+    .calculator-page__sidebar .ad-placeholder {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .calculator-page__title {
+        font-size: 22px;
+    }
+
+    .calculator-page__description {
+        font-size: 15px;
+    }
+
+    .calculator-page__meta {
+        flex-direction: column;
+        gap: 12px;
+    }
+}

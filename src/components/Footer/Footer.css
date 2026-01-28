@@ -1,0 +1,157 @@
+/**
+ * =============================================================================
+ * FOOTER STYLES - OMNICALCULATOR STYLE
+ * =============================================================================
+ */
+
+.footer {
+    margin-top: auto;
+    padding: 60px 0 40px;
+    background-color: var(--color-bg-secondary);
+    border-top: 1px solid var(--color-border-light);
+}
+
+.footer__content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 48px;
+    margin-bottom: 48px;
+}
+
+/* =============================================================================
+   BRAND SECTION
+   ============================================================================= */
+
+.footer__brand {
+    max-width: 280px;
+}
+
+.footer__logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    margin-bottom: 12px;
+}
+
+.footer__logo-icon {
+    width: 24px;
+    height: 24px;
+    color: var(--color-primary);
+}
+
+.footer__tagline {
+    font-size: 14px;
+    color: var(--color-text-muted);
+    margin-bottom: 0;
+    line-height: 1.6;
+}
+
+/* =============================================================================
+   LINKS SECTIONS
+   ============================================================================= */
+
+.footer__links-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.footer__links-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer__links-list a {
+    font-size: 14px;
+    color: var(--color-text-muted);
+    transition: color var(--transition-fast);
+}
+
+.footer__links-list a:hover {
+    color: var(--color-primary);
+}
+
+/* =============================================================================
+   BOTTOM BAR
+   ============================================================================= */
+
+.footer__bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 24px;
+    border-top: 1px solid var(--color-border-light);
+}
+
+.footer__copyright {
+    font-size: 13px;
+    color: var(--color-text-muted);
+    margin-bottom: 0;
+}
+
+.footer__social {
+    display: flex;
+    gap: 16px;
+}
+
+.footer__social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    color: var(--color-text-muted);
+    border-radius: 50%;
+    transition: all var(--transition-fast);
+}
+
+.footer__social-link:hover {
+    color: var(--color-primary);
+    background-color: var(--color-primary-light);
+}
+
+.footer__social-link svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* =============================================================================
+   RESPONSIVE
+   ============================================================================= */
+
+@media (max-width: 768px) {
+    .footer__content {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+    }
+
+    .footer__brand {
+        grid-column: 1 / -1;
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .footer__links {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer__content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .footer__bottom {
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+    }
+}

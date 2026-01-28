@@ -1,0 +1,117 @@
+/**
+ * =============================================================================
+ * CALCULATOR CARD STYLES - OMNICALCULATOR MATCH
+ * =============================================================================
+ */
+
+.calculator-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 8px;
+    background-color: transparent;
+    border-radius: 6px;
+    transition: all var(--transition-fast);
+}
+
+.calculator-card:hover {
+    background-color: var(--color-bg-secondary);
+}
+
+.calculator-card:hover .calculator-card__name {
+    color: var(--color-primary);
+}
+
+.calculator-card:hover .calculator-card__arrow {
+    transform: translateX(4px);
+    color: var(--color-primary);
+}
+
+.calculator-card__content {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Calculator name - Omni's link style */
+.calculator-card__name {
+    font-size: 15px;
+    font-weight: 400;
+    color: var(--color-primary);
+    transition: color var(--transition-fast);
+}
+
+.calculator-card__description {
+    font-size: 14px;
+    color: var(--color-text-muted);
+    margin-top: 4px;
+    line-height: 1.5;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.calculator-card__arrow {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    color: var(--color-text-muted);
+    transition: all var(--transition-fast);
+    opacity: 0;
+}
+
+.calculator-card:hover .calculator-card__arrow {
+    opacity: 1;
+}
+
+/* =============================================================================
+   FEATURED VARIANT
+   ============================================================================= */
+
+.calculator-card--featured {
+    padding: 20px;
+    background-color: var(--color-bg-secondary);
+    border: 0.8px solid var(--color-border-card);
+    border-radius: 8px;
+}
+
+.calculator-card--featured:hover {
+    border-color: var(--color-primary);
+    box-shadow: var(--shadow-card-hover);
+}
+
+.calculator-card--featured .calculator-card__name {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+}
+
+.calculator-card--featured:hover .calculator-card__name {
+    color: var(--color-primary);
+}
+
+.calculator-card--featured .calculator-card__arrow {
+    opacity: 1;
+}
+
+/* =============================================================================
+   RESPONSIVE
+   ============================================================================= */
+
+@media (max-width: 768px) {
+    .calculator-card {
+        padding: 10px 4px;
+    }
+
+    .calculator-card__name {
+        font-size: 14px;
+    }
+
+    .calculator-card--featured {
+        padding: 16px;
+    }
+
+    .calculator-card--featured .calculator-card__name {
+        font-size: 15px;
+    }
+}

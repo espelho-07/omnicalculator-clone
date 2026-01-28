@@ -1,0 +1,180 @@
+/**
+ * =============================================================================
+ * SEARCH BAR STYLES - OMNICALCULATOR EXACT MATCH
+ * =============================================================================
+ * 
+ * Hero search: Height 53.6px, border-radius 1000px (pill), 
+ * Border: 0.8px solid #D2DCFF
+ * Shadow: rgba(59, 104, 252, 0.1) 0px 6px 16px
+ */
+
+.search-bar {
+    position: relative;
+    width: 100%;
+}
+
+.search-bar__input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.search-bar__icon {
+    position: absolute;
+    left: 20px;
+    color: var(--color-text-muted);
+    pointer-events: none;
+    transition: color var(--transition-fast);
+    width: 20px;
+    height: 20px;
+}
+
+/* Base input styling */
+.search-bar__input {
+    width: 100%;
+    background-color: var(--color-bg-primary);
+    border: 0.8px solid var(--color-border-input);
+    border-radius: var(--border-radius-full);
+    transition: all var(--transition-fast);
+    color: var(--color-text-secondary);
+}
+
+.search-bar__input:focus {
+    outline: none;
+    border-color: var(--color-primary);
+}
+
+.search-bar__input::placeholder {
+    color: var(--color-text-muted);
+}
+
+.search-bar__clear {
+    position: absolute;
+    right: 16px;
+    padding: 4px;
+    color: var(--color-text-muted);
+    border-radius: 50%;
+    transition: all var(--transition-fast);
+}
+
+.search-bar__clear:hover {
+    color: var(--color-text-secondary);
+    background-color: var(--color-bg-secondary);
+}
+
+.search-bar__clear svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* =============================================================================
+   HERO VARIANT - Omni's main search bar
+   Height: 53.6px, pill-shaped, with shadow
+   ============================================================================= */
+
+.search-bar--hero .search-bar__input {
+    height: 53.6px;
+    padding: 0 50px 0 50px;
+    font-size: 16px;
+    box-shadow: var(--shadow-search);
+}
+
+.search-bar--hero .search-bar__icon {
+    left: 20px;
+    width: 22px;
+    height: 22px;
+}
+
+.search-bar--hero .search-bar__clear {
+    right: 20px;
+}
+
+/* =============================================================================
+   COMPACT VARIANT - Header search bar
+   ============================================================================= */
+
+.search-bar--compact .search-bar__input {
+    height: 40px;
+    padding: 0 40px 0 44px;
+    font-size: 14px;
+}
+
+.search-bar--compact .search-bar__icon {
+    left: 16px;
+    width: 18px;
+    height: 18px;
+}
+
+/* =============================================================================
+   RESULTS DROPDOWN
+   ============================================================================= */
+
+.search-bar__results {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+    background-color: var(--color-bg-primary);
+    border: 0.8px solid var(--color-border-input);
+    border-radius: 12px;
+    box-shadow: var(--shadow-search);
+    max-height: 320px;
+    overflow-y: auto;
+    z-index: var(--z-dropdown);
+}
+
+.search-bar__result {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 14px 20px;
+    text-align: left;
+    border-bottom: 1px solid var(--color-border-light);
+    transition: background-color var(--transition-fast);
+}
+
+.search-bar__result:last-child {
+    border-bottom: none;
+}
+
+.search-bar__result:hover {
+    background-color: var(--color-bg-secondary);
+}
+
+.search-bar__result-name {
+    font-size: 15px;
+    font-weight: var(--font-weight-medium);
+    color: var(--color-text-secondary);
+}
+
+.search-bar__result-category {
+    font-size: 13px;
+    color: var(--color-text-muted);
+    text-transform: capitalize;
+}
+
+.search-bar__no-results {
+    padding: var(--space-6);
+    text-align: center;
+    color: var(--color-text-muted);
+    font-size: 14px;
+}
+
+/* =============================================================================
+   RESPONSIVE
+   ============================================================================= */
+
+@media (max-width: 768px) {
+    .search-bar--hero .search-bar__input {
+        height: 48px;
+        padding: 0 44px;
+        font-size: 15px;
+    }
+
+    .search-bar--hero .search-bar__icon {
+        left: 16px;
+        width: 20px;
+        height: 20px;
+    }
+}

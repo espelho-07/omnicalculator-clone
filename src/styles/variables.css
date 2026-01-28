@@ -1,0 +1,148 @@
+/**
+ * =============================================================================
+ * CSS DESIGN SYSTEM - PIXEL-PERFECT OMNICALCULATOR MATCH
+ * =============================================================================
+ * 
+ * Exact values extracted from OmniCalculator.com for visual parity.
+ * 
+ * PRIMARY FONT: Poppins (matching Omni's __poppinsFont_0acb6d)
+ * PRIMARY COLOR: #3B68FC (Omni's exact blue)
+ * SHADOWS: Exact rgba values from computed styles
+ */
+
+:root {
+   /* ==========================================================================
+     TYPOGRAPHY - POPPINS (Matching Omni exactly)
+     ==========================================================================
+  */
+
+   --font-family: 'Poppins', Verdana, sans-serif;
+
+   /* Exact font sizes from Omni */
+   --font-size-xs: 12px;
+   --font-size-sm: 13.4px;
+   /* Omni's label size */
+   --font-size-base: 15px;
+   /* Omni's nav/body size */
+   --font-size-md: 15.8px;
+   /* Omni's card title */
+   --font-size-lg: 18px;
+   /* Omni's input text */
+   --font-size-xl: 22px;
+   --font-size-2xl: 30px;
+   /* Omni's "Your life in" */
+   --font-size-3xl: 34px;
+   /* Omni's "3787 free" & "calculators" */
+   --font-size-4xl: 40px;
+
+   /* Font weights */
+   --font-weight-normal: 400;
+   --font-weight-medium: 500;
+   --font-weight-semibold: 600;
+   --font-weight-bold: 700;
+
+   /* Line heights */
+   --line-height-tight: 1.2;
+   --line-height-normal: 1.4;
+   --line-height-relaxed: 1.6;
+
+   /* ==========================================================================
+     COLORS - EXACT OMNI VALUES
+     ==========================================================================
+  */
+
+   /* Primary brand color - Omni's exact blue */
+   --color-primary: #3B68FC;
+   --color-primary-hover: #2952d9;
+   --color-primary-light: rgba(59, 104, 252, 0.1);
+
+   /* Background colors - Omni's exact values */
+   --color-bg-primary: #FFFFFF;
+   --color-bg-secondary: #F8F9FB;
+   /* Omni's light gray */
+   --color-bg-hero: #F7F9FF;
+   /* Hero section background */
+
+   /* Text colors - Omni's exact values */
+   --color-text-primary: #0A0A0A;
+   /* Near-black for headlines */
+   --color-text-secondary: #212427;
+   /* Omni's main text */
+   --color-text-tertiary: #6B7280;
+   --color-text-muted: #9CA3AF;
+
+   /* Border colors - Omni's exact values */
+   --color-border-input: #D2DCFF;
+   /* Blue-tinted border */
+   --color-border-card: #C3C8D4;
+   /* Card borders */
+   --color-border-light: #E5E7EB;
+
+   /* ==========================================================================
+     SPACING
+     ==========================================================================
+  */
+
+   --space-1: 4px;
+   --space-2: 8px;
+   --space-3: 12px;
+   --space-4: 16px;
+   --space-5: 20px;
+   --space-6: 24px;
+   --space-8: 32px;
+   --space-10: 40px;
+   --space-12: 48px;
+   --space-16: 64px;
+   --space-20: 80px;
+
+   /* ==========================================================================
+     LAYOUT - OMNI DIMENSIONS
+     ==========================================================================
+  */
+
+   --container-max-width: 1200px;
+   --container-padding: 24px;
+
+   /* Header - Omni's exact height */
+   --header-height: 60px;
+   --header-height-with-nav: 109px;
+
+   /* ==========================================================================
+     BORDERS & SHADOWS - OMNI EXACT VALUES
+     ==========================================================================
+  */
+
+   /* Border radius - Omni values */
+   --border-radius-sm: 6px;
+   /* Sign up button */
+   --border-radius-md: 8px;
+   /* Cards */
+   --border-radius-lg: 12px;
+   --border-radius-xl: 16px;
+   --border-radius-full: 1000px;
+   /* Pill-shaped inputs */
+
+   /* Shadows - Omni's exact computed values */
+   --shadow-header: 0px 6px 16px 0px rgba(59, 104, 252, 0.1), 0px 1px 2.8px 1px rgba(41, 76, 194, 0.06);
+   --shadow-card: 0px 1px 2px 0px rgba(59, 104, 252, 0.1);
+   --shadow-search: 0px 6px 16px 0px rgba(59, 104, 252, 0.1);
+   --shadow-card-hover: 0px 4px 12px 0px rgba(59, 104, 252, 0.15);
+
+   /* ==========================================================================
+     TRANSITIONS
+     ==========================================================================
+  */
+
+   --transition-fast: 150ms ease;
+   --transition-normal: 200ms ease;
+   --transition-slow: 300ms ease;
+
+   /* ==========================================================================
+     Z-INDEX
+     ==========================================================================
+  */
+
+   --z-dropdown: 100;
+   --z-sticky: 200;
+   --z-modal: 300;
+}

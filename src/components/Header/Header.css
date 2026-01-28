@@ -1,0 +1,231 @@
+/**
+ * =============================================================================
+ * HEADER STYLES - OMNICALCULATOR EXACT MATCH
+ * =============================================================================
+ * 
+ * Height: 109px total (60px main + 49px nav)
+ * Shadow: rgba(59, 104, 252, 0.1) 0px 6px 16px
+ * Background: Pure white
+ */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: var(--z-sticky);
+    background-color: var(--color-bg-primary);
+    box-shadow: var(--shadow-header);
+}
+
+.header__main {
+    height: 60px;
+}
+
+.header__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+    gap: var(--space-6);
+}
+
+/* =============================================================================
+   LOGO - OMNI STYLE
+   184x18px horizontal logo with "omni" in blue, "calculator" in dark
+   ============================================================================= */
+
+.header__logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.header__logo-svg {
+    width: 184px;
+    height: 18px;
+}
+
+/* =============================================================================
+   HEADER SEARCH
+   ============================================================================= */
+
+.header__search {
+    flex: 1;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* =============================================================================
+   AUTH BUTTONS - OMNI EXACT
+   ============================================================================= */
+
+.header__actions {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    flex-shrink: 0;
+}
+
+.header__login {
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: var(--font-weight-medium);
+    color: var(--color-text-secondary);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    transition: color var(--transition-fast);
+}
+
+.header__login:hover {
+    color: var(--color-primary);
+}
+
+/* Sign up button - Omni's exact style */
+.header__signup {
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: var(--font-weight-medium);
+    color: white;
+    background-color: var(--color-primary);
+    border: none;
+    border-radius: var(--border-radius-sm);
+    cursor: pointer;
+    transition: background-color var(--transition-fast);
+}
+
+.header__signup:hover {
+    background-color: var(--color-primary-hover);
+}
+
+.header__mobile-toggle {
+    display: none;
+    padding: var(--space-2);
+    color: var(--color-text-secondary);
+}
+
+/* =============================================================================
+   CATEGORY NAVIGATION - OMNI STYLE
+   Height: 49px, horizontal scrolling list
+   ============================================================================= */
+
+.header__nav {
+    height: 49px;
+    border-top: 1px solid var(--color-border-light);
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.header__nav::-webkit-scrollbar {
+    display: none;
+}
+
+.header__nav-list {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    gap: 0;
+}
+
+.header__nav-item {
+    flex-shrink: 0;
+}
+
+/* Nav link - Omni's 15px font */
+.header__nav-link {
+    display: flex;
+    align-items: center;
+    height: 49px;
+    padding: 0 var(--space-4);
+    font-size: 15px;
+    font-weight: var(--font-weight-normal);
+    color: var(--color-text-secondary);
+    border-bottom: 2px solid transparent;
+    transition: all var(--transition-fast);
+    white-space: nowrap;
+}
+
+.header__nav-link:hover {
+    color: var(--color-primary);
+}
+
+/* Active category - blue underline */
+.header__nav-link--active {
+    color: var(--color-primary);
+    border-bottom-color: var(--color-primary);
+}
+
+/* =============================================================================
+   RESPONSIVE
+   ============================================================================= */
+
+@media (max-width: 1024px) {
+    .header__search {
+        max-width: 360px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header__container {
+        gap: var(--space-4);
+    }
+
+    .header__search {
+        display: none;
+    }
+
+    .header__login {
+        display: none;
+    }
+
+    .header__mobile-toggle {
+        display: flex;
+    }
+
+    .header__nav {
+        display: none;
+    }
+
+    .header__nav--open {
+        display: block;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        height: auto;
+        max-height: calc(100vh - 60px);
+        overflow-y: auto;
+        background-color: var(--color-bg-primary);
+        box-shadow: var(--shadow-header);
+        border-top: none;
+    }
+
+    .header__nav--open .header__nav-list {
+        flex-direction: column;
+        align-items: stretch;
+        padding: var(--space-4);
+        gap: 0;
+    }
+
+    .header__nav--open .header__nav-link {
+        height: auto;
+        padding: var(--space-4);
+        border-bottom: none;
+        border-radius: var(--border-radius-md);
+    }
+
+    .header__nav--open .header__nav-link--active {
+        background-color: var(--color-primary-light);
+    }
+}
+
+@media (max-width: 480px) {
+    .header__logo-svg {
+        width: 140px;
+        height: 14px;
+    }
+
+    .header__signup {
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+}

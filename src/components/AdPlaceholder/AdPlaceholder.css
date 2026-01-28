@@ -1,0 +1,145 @@
+/**
+ * =============================================================================
+ * AD PLACEHOLDER STYLES
+ * =============================================================================
+ * 
+ * DESIGN DECISIONS:
+ * - Light dashed border indicates placeholder status
+ * - Centered label and size for clarity
+ * - Each variant has fixed dimensions matching ad standards
+ * 
+ * WHY THESE AD SIZES:
+ * - banner (728×90): Classic leaderboard, works between sections
+ * - sidebar (300×250): Medium rectangle, fits side columns
+ * - sidebar-tall (300×600): Half page, more visibility
+ * - inline (336×280): Large rectangle, within content
+ * - mobile (320×50): Mobile banner, compact
+ */
+
+.ad-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    background-color: var(--color-bg-tertiary);
+    border: 2px dashed var(--color-border-medium);
+    border-radius: var(--border-radius-md);
+    margin: var(--space-8) auto;
+}
+
+.ad-placeholder__label {
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-text-tertiary);
+    text-transform: uppercase;
+    letter-spacing: var(--letter-spacing-wide);
+}
+
+.ad-placeholder__size {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+    font-family: monospace;
+}
+
+/* =============================================================================
+   VARIANTS
+   ============================================================================= 
+   WHY FIXED HEIGHTS:
+   - Prevents layout shift when real ads load
+   - Matches industry standard ad dimensions
+*/
+
+/**
+ * Banner - between sections
+ * Position: Between hero and categories, between major sections
+ * WHY HERE: High scroll visibility, natural content break
+ */
+.ad-placeholder--banner {
+    width: 100%;
+    max-width: 728px;
+    height: 90px;
+}
+
+/**
+ * Leaderboard - wide top banner
+ * Position: Top of category pages
+ * WHY HERE: Premium placement, guaranteed views
+ */
+.ad-placeholder--leaderboard {
+    width: 100%;
+    max-width: 970px;
+    height: 90px;
+}
+
+/**
+ * Sidebar - medium rectangle
+ * Position: Right sidebar on calculator detail pages
+ * WHY HERE: Always visible during calculator use
+ */
+.ad-placeholder--sidebar {
+    width: 300px;
+    height: 250px;
+    margin: var(--space-6) 0;
+}
+
+/**
+ * Sidebar tall - half page
+ * Position: Below first sidebar ad
+ * WHY HERE: Extended visibility during scroll
+ */
+.ad-placeholder--sidebar-tall {
+    width: 300px;
+    height: 600px;
+    margin: var(--space-6) 0;
+}
+
+/**
+ * Inline - within content
+ * Position: Between calculator list items (every 10 items)
+ * WHY HERE: Captures attention during browsing without disrupting too much
+ */
+.ad-placeholder--inline {
+    width: 100%;
+    max-width: 336px;
+    height: 280px;
+}
+
+/**
+ * Mobile - compact banner
+ * Position: Between sections on mobile
+ * WHY HERE: Works with limited mobile space
+ */
+.ad-placeholder--mobile {
+    width: 100%;
+    max-width: 320px;
+    height: 50px;
+}
+
+/* =============================================================================
+   RESPONSIVE
+   ============================================================================= 
+   WHY HIDE LARGE ADS ON MOBILE:
+   - Doesn't fit viewport
+   - Mobile-specific ads should replace them
+*/
+
+@media (max-width: 768px) {
+
+    .ad-placeholder--banner,
+    .ad-placeholder--leaderboard {
+        max-width: 100%;
+        height: 60px;
+    }
+
+    .ad-placeholder--sidebar,
+    .ad-placeholder--sidebar-tall {
+        width: 100%;
+        height: 200px;
+    }
+
+    .ad-placeholder--inline {
+        max-width: 100%;
+        height: 200px;
+    }
+}

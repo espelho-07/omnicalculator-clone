@@ -1,0 +1,91 @@
+/**
+ * =============================================================================
+ * CATEGORY CARD STYLES - OMNICALCULATOR EXACT MATCH
+ * =============================================================================
+ * 
+ * Background: #F8F9FB
+ * Border: 0.8px solid #C3C8D4
+ * Border-radius: 8px
+ * Padding: 34px 8px 24px
+ * Shadow: rgba(59, 104, 252, 0.1) 0px 1px 2px
+ * Title: 15.8px, weight 600
+ * Count: 15px
+ * Icon height: 68px
+ */
+
+.category-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 34px 8px 24px;
+    background-color: var(--color-bg-secondary);
+    border: 0.8px solid var(--color-border-card);
+    border-radius: 8px;
+    box-shadow: var(--shadow-card);
+    text-align: center;
+    transition: all var(--transition-normal);
+    cursor: pointer;
+}
+
+.category-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-card-hover);
+    border-color: var(--color-primary);
+}
+
+/* Icon wrapper - 68px height area */
+.category-card__icon-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 68px;
+    margin-bottom: 12px;
+}
+
+.category-card__icon {
+    width: 48px;
+    height: 48px;
+    color: var(--icon-color, var(--color-primary));
+}
+
+/* Title - 15.8px, weight 600 */
+.category-card__name {
+    font-size: 15.8px;
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text-secondary);
+    margin-bottom: 4px;
+    line-height: 1.3;
+}
+
+/* Count - 15px */
+.category-card__count {
+    font-size: 15px;
+    color: var(--color-text-secondary);
+}
+
+/* =============================================================================
+   RESPONSIVE
+   ============================================================================= */
+
+@media (max-width: 768px) {
+    .category-card {
+        padding: 24px 8px 20px;
+    }
+
+    .category-card__icon-wrapper {
+        height: 56px;
+    }
+
+    .category-card__icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .category-card__name {
+        font-size: 14px;
+    }
+
+    .category-card__count {
+        font-size: 13px;
+    }
+}
